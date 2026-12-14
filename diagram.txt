@@ -1,0 +1,13 @@
+Two-Factor Door Lock (RFID + PIN)
+=================================
+
+   +-----------------+     +-------------------+     +------------------+
+   | RC522 + Keypad  | --> |      ESP32        | --> | Relay lock + Clo |
+   |   (INPUT)       |     |  (controller)     |     |  (OUTPUT/CLOUD)  |
+   +-----------------+     +-------------------+     +------------------+
+                                   |
+                                   v
+                            Wi-Fi / TLS / MQTT
+                                   |
+                                   v
+                        Backend (Node/Express) --> MongoDB --> Dashboard
