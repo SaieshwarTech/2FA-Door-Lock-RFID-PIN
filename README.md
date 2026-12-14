@@ -6,21 +6,21 @@
 [![License](https://img.shields.io/badge/license-MIT-lightgrey.svg)](LICENSE)
 [![Made by SaieshwarTech](https://img.shields.io/badge/made%20by-SaieshwarTech-black.svg)](https://github.com/SaieshwarTech)
 
-> Secure ESP32-based embedded system demonstrating practical IoT security.
+> ESP32 IoT security project (Arduino/C++): Card plus keypad PIN required; lockout after N failed attempts
 
-An **ESP32 IoT security** project focused on secure-by-design embedded firmware: integrity, authentication and tamper-evidence.
+An **ESP32 IoT security** project focused on mfa, brute-force lockout, defense in depth.
 Part of a 131-project IoT & hardware-security collection by **SaieshwarTech**.
 
 ---
 
 ## Concept
-Secure ESP32-based embedded system demonstrating practical IoT security.
+Card plus keypad PIN required; lockout after N failed attempts.
 
 ## Security Angle
-Secure-by-design embedded firmware: integrity, authentication and tamper-evidence.
+MFA, brute-force lockout, defense in depth.
 
 ## Hardware
-`ESP32`
+`ESP32, RC522, 4x4 keypad, relay/servo`
 
 ## Architecture & Data Flow
 
@@ -53,8 +53,13 @@ flowchart LR
 - Hash any UIDs/PINs; use **TLS** or **signed payloads** for telemetry.
 - Attack-style tooling (scanning, jamming/deauth detection, honeypots) — **authorized networks only**.
 
+## Keywords
+Two-Factor Door Lock (RFID + PIN) · ESP32 · ESP32, RC522, 4x4 keypad, relay/servo · MFA, brute-force lockout, defense in depth. · Arduino · C++ ·
+IoT security · embedded systems · hardware security · firmware · cybersecurity ·
+Espressif ESP32 · secure IoT · esp32 · esp32-arduino · iot · iot-security · internet-of-things · embedded · embedded-systems · arduino · cybersecurity · security
+
 ## Topics
-`esp32` `iot` `iot-security` `embedded` `arduino` `cybersecurity` `hardware-security` `firmware` `door` `lock` `rfid` `pin`
+`esp32` `esp32-arduino` `iot` `iot-security` `internet-of-things` `embedded` `embedded-systems` `arduino` `cybersecurity` `security` `hardware-security` `firmware` `espressif` `microcontroller` `rfid` `rc522` `2fa` `access-control` `door` `lock`
 
 ---
 
