@@ -59,7 +59,11 @@ flowchart LR
 ---
 
 ### Author
-**Saieshwar** · [SaieshwarTech](https://github.com/SaieshwarTech)
+**Saieshwar**
+
+- GitHub: [SaieshwarTech](https://github.com/SaieshwarTech)
+- LinkedIn: [saieshwarrr](https://in.linkedin.com/in/saieshwarrr)
+- Instagram: [m.saieshwarr](https://www.instagram.com/m.saieshwarr/)
 
 ### License
 Released under the **MIT License** — see [LICENSE](LICENSE). © 2026 Saieshwar.
